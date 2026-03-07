@@ -1,0 +1,28 @@
+h1{
+    color:darkmagenta
+}
+
+h1{
+    color:blue;
+}
+p{
+    color:cornflowerblue;
+}
+
+/*  Thise is the id selector */
+#Third_Title{
+    color:darkmagenta;
+}
+
+
+/* This is the class selector */
+.Third_Level_Heading{
+    color :darkolivegreen;
+}
+
+h6,h3{
+    color:darkcyan;
+    color:rgb(28, 202, 202);
+
+}
+
